@@ -1,0 +1,19 @@
+
+```bash
+cat > .gitignore <<'EOF'
+# Sensitive or temporary files
+*.draft
+*.report
+*.log
+*.tmp
+.env
+.env.*
+reports/
+drafts/
+
+# Editor files
+*.swp
+*~
+.vscode/
+.idea/
+EOF
