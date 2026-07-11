@@ -1,7 +1,6 @@
 # tor-report-launcher
 Script for reporting though tor for example easy CIA reporting
 
-cat > README.md <<'EOF'
 # Tor Report Launcher
 
 A small Bash utility that opens the publicly listed CIA reporting page
